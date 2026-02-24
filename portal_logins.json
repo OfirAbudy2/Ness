@@ -1,0 +1,2992 @@
+[
+  {
+    "StudentID": "STU000140",
+    "Timestamp": "2026-02-15T13:32:14Z",
+    "Action": "login",
+    "Duration": 2296
+  },
+  {
+    "StudentID": "STU000147",
+    "Timestamp": "2026-02-12T23:36:19Z",
+    "Action": "login",
+    "Duration": 1706
+  },
+  {
+    "StudentID": "STU000106",
+    "Timestamp": "2026-02-16T16:44:54Z",
+    "Action": "login",
+    "Duration": 996
+  },
+  {
+    "StudentID": "STU000129",
+    "Timestamp": "2025-12-27T03:30:13Z",
+    "Action": "login",
+    "Duration": 5018
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2025-12-29T08:40:39Z",
+    "Action": "login",
+    "Duration": 4469
+  },
+  {
+    "StudentID": "STU000012",
+    "Timestamp": "2026-02-14T18:24:39Z",
+    "Action": "login",
+    "Duration": 3341
+  },
+  {
+    "StudentID": "STU000140",
+    "Timestamp": "2026-02-19T07:34:37Z",
+    "Action": "login",
+    "Duration": 1058
+  },
+  {
+    "StudentID": "STU000126",
+    "Timestamp": "2026-01-04T17:13:32Z",
+    "Action": "login",
+    "Duration": 5720
+  },
+  {
+    "StudentID": "STU000043",
+    "Timestamp": "2026-01-02T01:33:40Z",
+    "Action": "login",
+    "Duration": 4473
+  },
+  {
+    "StudentID": "STU000118",
+    "Timestamp": "2026-02-04T20:09:57Z",
+    "Action": "login",
+    "Duration": 6616
+  },
+  {
+    "StudentID": "STU000104",
+    "Timestamp": "2026-01-21T19:18:57Z",
+    "Action": "login",
+    "Duration": 2077
+  },
+  {
+    "StudentID": "STU000122",
+    "Timestamp": "2026-02-12T12:51:39Z",
+    "Action": "login",
+    "Duration": 1100
+  },
+  {
+    "StudentID": "STU000087",
+    "Timestamp": "2026-02-06T18:32:40Z",
+    "Action": "login",
+    "Duration": -6683
+  },
+  {
+    "StudentID": "STU000122",
+    "Timestamp": "2026-02-15T15:17:55Z",
+    "Action": "login",
+    "Duration": 2658
+  },
+  {
+    "StudentID": "STU000028",
+    "Timestamp": "2026-01-14T06:07:02Z",
+    "Action": "login",
+    "Duration": 3496
+  },
+  {
+    "StudentID": "STU000159",
+    "Timestamp": "2025-12-29T12:32:34Z",
+    "Action": "login",
+    "Duration": 2191
+  },
+  {
+    "StudentID": "STU000034",
+    "Timestamp": "2025-12-28T21:05:51Z",
+    "Action": "login",
+    "Duration": 351
+  },
+  {
+    "StudentID": "STU000050",
+    "Timestamp": "2026-01-10T18:24:41Z",
+    "Action": "login",
+    "Duration": 1921
+  },
+  {
+    "StudentID": "STU000004",
+    "Timestamp": "2026-01-23T05:57:33Z",
+    "Action": "login",
+    "Duration": 2698
+  },
+  {
+    "StudentID": "STU000186",
+    "Timestamp": "2026-01-30T04:01:16Z",
+    "Action": "login",
+    "Duration": 2062
+  },
+  {
+    "StudentID": "STU000159",
+    "Timestamp": "2026-02-13T02:20:37Z",
+    "Action": "login",
+    "Duration": 919
+  },
+  {
+    "StudentID": "STU000128",
+    "Timestamp": "2026-02-21T04:42:44Z",
+    "Action": "login",
+    "Duration": 1065
+  },
+  {
+    "StudentID": "STU000131",
+    "Timestamp": "2026-01-19T23:50:05Z",
+    "Action": "login",
+    "Duration": 5939
+  },
+  {
+    "StudentID": "STU000051",
+    "Timestamp": "2026-02-16T03:48:43Z",
+    "Action": "login",
+    "Duration": 3638
+  },
+  {
+    "StudentID": "STU000006",
+    "Timestamp": "2026-02-01T03:31:52Z",
+    "Action": "login",
+    "Duration": 5245
+  },
+  {
+    "StudentID": "STU000106",
+    "Timestamp": "2026-02-16T01:28:19Z",
+    "Action": "login",
+    "Duration": 5104
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-02-16T22:03:40Z",
+    "Action": "login",
+    "Duration": 1733
+  },
+  {
+    "StudentID": "STU000162",
+    "Timestamp": "2026-02-16T12:19:25Z",
+    "Action": "login",
+    "Duration": -5231
+  },
+  {
+    "StudentID": "STU000056",
+    "Timestamp": "2026-02-16T02:06:15Z",
+    "Action": "login",
+    "Duration": 1830
+  },
+  {
+    "StudentID": "STU000139",
+    "Timestamp": "2026-02-24T01:23:33Z",
+    "Action": "login",
+    "Duration": 4865
+  },
+  {
+    "StudentID": "STU000035",
+    "Timestamp": "2026-01-18T06:08:09Z",
+    "Action": "login",
+    "Duration": 6128
+  },
+  {
+    "StudentID": "STU000161",
+    "Timestamp": "2026-01-29T09:57:34Z",
+    "Action": "login",
+    "Duration": 1543
+  },
+  {
+    "StudentID": "STU000081",
+    "Timestamp": "2026-02-23T05:23:29Z",
+    "Action": "login",
+    "Duration": 2640
+  },
+  {
+    "StudentID": "STU000050",
+    "Timestamp": "2026-01-16T20:18:56Z",
+    "Action": "login",
+    "Duration": 6435
+  },
+  {
+    "StudentID": "STU000050",
+    "Timestamp": "2026-01-05T01:42:24Z",
+    "Action": "login",
+    "Duration": 1157
+  },
+  {
+    "StudentID": "STU000062",
+    "Timestamp": "2026-01-08T12:50:48Z",
+    "Action": "login",
+    "Duration": 6012
+  },
+  {
+    "StudentID": "STU000023",
+    "Timestamp": "2026-01-20T20:40:31Z",
+    "Action": "login",
+    "Duration": 3237
+  },
+  {
+    "StudentID": "STU000025",
+    "Timestamp": "2026-02-06T21:09:12Z",
+    "Action": "login",
+    "Duration": 6877
+  },
+  {
+    "StudentID": "STU000108",
+    "Timestamp": "2026-02-17T09:55:44Z",
+    "Action": "login",
+    "Duration": 6531
+  },
+  {
+    "StudentID": "STU000181",
+    "Timestamp": "2026-01-07T21:36:41Z",
+    "Action": "login",
+    "Duration": 1703
+  },
+  {
+    "StudentID": "STU000104",
+    "Timestamp": "2025-12-28T09:22:59Z",
+    "Action": "login",
+    "Duration": 846
+  },
+  {
+    "StudentID": "STU000052",
+    "Timestamp": "2026-02-19T23:57:57Z",
+    "Action": "login",
+    "Duration": 5650
+  },
+  {
+    "StudentID": "STU000092",
+    "Timestamp": "2026-01-30T17:56:49Z",
+    "Action": "login",
+    "Duration": 1005
+  },
+  {
+    "StudentID": "STU000181",
+    "Timestamp": "2026-02-13T18:19:28Z",
+    "Action": "login",
+    "Duration": 5259
+  },
+  {
+    "StudentID": "STU000195",
+    "Timestamp": "2026-01-29T00:24:29Z",
+    "Action": "login",
+    "Duration": 4178
+  },
+  {
+    "StudentID": "STU000176",
+    "Timestamp": "2026-01-14T00:25:17Z",
+    "Action": "login",
+    "Duration": 6636
+  },
+  {
+    "StudentID": "STU000019",
+    "Timestamp": "2026-02-11T11:18:55Z",
+    "Action": "login",
+    "Duration": 929
+  },
+  {
+    "StudentID": "STU000007",
+    "Timestamp": "2025-12-30T07:14:03Z",
+    "Action": "login",
+    "Duration": 6302
+  },
+  {
+    "StudentID": "STU000142",
+    "Timestamp": "2026-02-24T05:14:34Z",
+    "Action": "login",
+    "Duration": 4277
+  },
+  {
+    "StudentID": "STU000146",
+    "Timestamp": "2026-02-11T09:27:32Z",
+    "Action": "login",
+    "Duration": 1260
+  },
+  {
+    "StudentID": "STU000049",
+    "Timestamp": "2026-01-13T14:00:11Z",
+    "Action": "login",
+    "Duration": 1001
+  },
+  {
+    "StudentID": "STU000053",
+    "Timestamp": "2026-01-12T09:56:13Z",
+    "Action": "login",
+    "Duration": 6943
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-01-23T03:39:37Z",
+    "Action": "login",
+    "Duration": 5572
+  },
+  {
+    "StudentID": "STU000025",
+    "Timestamp": "2026-02-20T22:59:05Z",
+    "Action": "login",
+    "Duration": 567
+  },
+  {
+    "StudentID": "STU000035",
+    "Timestamp": "2026-02-09T12:42:19Z",
+    "Action": "login",
+    "Duration": 695
+  },
+  {
+    "StudentID": "STU000196",
+    "Timestamp": "2026-01-05T01:21:44Z",
+    "Action": "login",
+    "Duration": 2737
+  },
+  {
+    "StudentID": "STU000101",
+    "Timestamp": "2026-02-10T00:05:52Z",
+    "Action": "login",
+    "Duration": 3553
+  },
+  {
+    "StudentID": "STU000132",
+    "Timestamp": "2026-01-30T02:12:39Z",
+    "Action": "login",
+    "Duration": 3583
+  },
+  {
+    "StudentID": "STU000054",
+    "Timestamp": "2026-02-23T00:16:13Z",
+    "Action": "login",
+    "Duration": 3116
+  },
+  {
+    "StudentID": "STU000004",
+    "Timestamp": "2025-12-30T15:15:15Z",
+    "Action": "login",
+    "Duration": 6976
+  },
+  {
+    "StudentID": "STU000052",
+    "Timestamp": "2026-01-13T06:23:25Z",
+    "Action": "login",
+    "Duration": 3401
+  },
+  {
+    "StudentID": "STU000117",
+    "Timestamp": "2026-01-30T13:51:24Z",
+    "Action": "login",
+    "Duration": 6116
+  },
+  {
+    "StudentID": "STU000095",
+    "Timestamp": "2026-02-04T00:25:29Z",
+    "Action": "login",
+    "Duration": 1658
+  },
+  {
+    "StudentID": "STU000155",
+    "Timestamp": "2026-01-11T16:39:32Z",
+    "Action": "login",
+    "Duration": 836
+  },
+  {
+    "StudentID": "STU000132",
+    "Timestamp": "2025-12-28T03:55:41Z",
+    "Action": "login",
+    "Duration": 2711
+  },
+  {
+    "StudentID": "STU000022",
+    "Timestamp": "2026-02-03T22:34:44Z",
+    "Action": "login",
+    "Duration": 4726
+  },
+  {
+    "StudentID": "STU000154",
+    "Timestamp": "2026-01-14T04:56:35Z",
+    "Action": "login",
+    "Duration": 4191
+  },
+  {
+    "StudentID": "STU000150",
+    "Timestamp": "2026-01-28T18:31:50Z",
+    "Action": "login",
+    "Duration": 6653
+  },
+  {
+    "StudentID": "STU000196",
+    "Timestamp": "2026-01-20T17:48:06Z",
+    "Action": "login",
+    "Duration": 2349
+  },
+  {
+    "StudentID": "STU000030",
+    "Timestamp": "2026-01-11T04:54:56Z",
+    "Action": "login",
+    "Duration": 6733
+  },
+  {
+    "StudentID": "STU000104",
+    "Timestamp": "2026-01-08T14:24:57Z",
+    "Action": "login",
+    "Duration": 2762
+  },
+  {
+    "StudentID": "STU000138",
+    "Timestamp": "2026-01-31T13:51:27Z",
+    "Action": "login",
+    "Duration": 6345
+  },
+  {
+    "StudentID": "STU000111",
+    "Timestamp": "2026-01-13T07:02:36Z",
+    "Action": "login",
+    "Duration": 3383
+  },
+  {
+    "StudentID": "STU000053",
+    "Timestamp": "2026-01-13T14:39:29Z",
+    "Action": "login",
+    "Duration": 637
+  },
+  {
+    "StudentID": "STU000088",
+    "Timestamp": "2026-01-24T22:59:23Z",
+    "Action": "login",
+    "Duration": 3900
+  },
+  {
+    "StudentID": "STU000026",
+    "Timestamp": "2025-12-27T16:41:22Z",
+    "Action": "login",
+    "Duration": -2914
+  },
+  {
+    "StudentID": "STU000164",
+    "Timestamp": "2025-12-31T11:30:30Z",
+    "Action": "login",
+    "Duration": 1961
+  },
+  {
+    "StudentID": "STU000070",
+    "Timestamp": "2026-01-24T16:24:41Z",
+    "Action": "login",
+    "Duration": 2827
+  },
+  {
+    "StudentID": "STU000056",
+    "Timestamp": "2026-02-04T02:21:25Z",
+    "Action": "login",
+    "Duration": 4725
+  },
+  {
+    "StudentID": "STU000047",
+    "Timestamp": "2026-02-16T10:10:05Z",
+    "Action": "login",
+    "Duration": 689
+  },
+  {
+    "StudentID": "STU000100",
+    "Timestamp": "2026-02-14T15:20:09Z",
+    "Action": "login",
+    "Duration": 4136
+  },
+  {
+    "StudentID": "STU000165",
+    "Timestamp": "2026-01-16T08:50:17Z",
+    "Action": "login",
+    "Duration": 5804
+  },
+  {
+    "StudentID": "STU000031",
+    "Timestamp": "2026-02-03T01:17:30Z",
+    "Action": "login",
+    "Duration": 4769
+  },
+  {
+    "StudentID": "STU000006",
+    "Timestamp": "2026-01-06T19:25:58Z",
+    "Action": "login",
+    "Duration": 5101
+  },
+  {
+    "StudentID": "STU000028",
+    "Timestamp": "2026-01-18T16:19:29Z",
+    "Action": "login",
+    "Duration": 2162
+  },
+  {
+    "StudentID": "STU000114",
+    "Timestamp": "2026-02-03T15:41:41Z",
+    "Action": "login",
+    "Duration": 4195
+  },
+  {
+    "StudentID": "STU000013",
+    "Timestamp": "2026-01-14T15:25:29Z",
+    "Action": "login",
+    "Duration": 5368
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2025-12-27T17:07:20Z",
+    "Action": "login",
+    "Duration": 866
+  },
+  {
+    "StudentID": "STU000067",
+    "Timestamp": "2026-01-20T00:36:45Z",
+    "Action": "login",
+    "Duration": -2259
+  },
+  {
+    "StudentID": "STU000088",
+    "Timestamp": "2026-02-18T01:43:47Z",
+    "Action": "login",
+    "Duration": 4487
+  },
+  {
+    "StudentID": "STU000131",
+    "Timestamp": "2026-02-05T00:37:26Z",
+    "Action": "login",
+    "Duration": 4325
+  },
+  {
+    "StudentID": "STU000146",
+    "Timestamp": "2026-01-05T08:10:47Z",
+    "Action": "login",
+    "Duration": 5286
+  },
+  {
+    "StudentID": "STU000114",
+    "Timestamp": "2026-01-03T01:33:07Z",
+    "Action": "login",
+    "Duration": 4560
+  },
+  {
+    "StudentID": "STU000153",
+    "Timestamp": "2025-12-31T01:07:29Z",
+    "Action": "login",
+    "Duration": 3225
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-02-02T03:13:13Z",
+    "Action": "login",
+    "Duration": 3924
+  },
+  {
+    "StudentID": "STU000044",
+    "Timestamp": "2026-02-12T18:38:59Z",
+    "Action": "login",
+    "Duration": 4499
+  },
+  {
+    "StudentID": "STU000157",
+    "Timestamp": "2026-02-22T14:05:35Z",
+    "Action": "login",
+    "Duration": 539
+  },
+  {
+    "StudentID": "STU000110",
+    "Timestamp": "2026-02-12T16:20:53Z",
+    "Action": "login",
+    "Duration": 3506
+  },
+  {
+    "StudentID": "STU000073",
+    "Timestamp": "2026-02-15T19:26:17Z",
+    "Action": "login",
+    "Duration": 3325
+  },
+  {
+    "StudentID": "STU000154",
+    "Timestamp": "2026-01-25T23:56:04Z",
+    "Action": "login",
+    "Duration": 3054
+  },
+  {
+    "StudentID": "STU000136",
+    "Timestamp": "2026-01-23T09:50:57Z",
+    "Action": "login",
+    "Duration": 4018
+  },
+  {
+    "StudentID": "STU000168",
+    "Timestamp": "2026-01-21T20:34:44Z",
+    "Action": "login",
+    "Duration": 4652
+  },
+  {
+    "StudentID": "STU000073",
+    "Timestamp": "2026-01-24T09:49:36Z",
+    "Action": "login",
+    "Duration": 280
+  },
+  {
+    "StudentID": "STU000004",
+    "Timestamp": "2026-01-19T10:56:49Z",
+    "Action": "login",
+    "Duration": 4858
+  },
+  {
+    "StudentID": "STU000011",
+    "Timestamp": "2026-01-10T20:52:39Z",
+    "Action": "login",
+    "Duration": 3408
+  },
+  {
+    "StudentID": "STU000194",
+    "Timestamp": "2026-02-02T12:39:53Z",
+    "Action": "login",
+    "Duration": 492
+  },
+  {
+    "StudentID": "STU000081",
+    "Timestamp": "2026-02-03T06:52:34Z",
+    "Action": "login",
+    "Duration": 470
+  },
+  {
+    "StudentID": "STU000149",
+    "Timestamp": "2026-01-26T15:53:07Z",
+    "Action": "login",
+    "Duration": 662
+  },
+  {
+    "StudentID": "STU000058",
+    "Timestamp": "2026-02-06T08:50:48Z",
+    "Action": "login",
+    "Duration": 5951
+  },
+  {
+    "StudentID": "STU000123",
+    "Timestamp": "2026-01-20T00:41:42Z",
+    "Action": "login",
+    "Duration": 6249
+  },
+  {
+    "StudentID": "STU000063",
+    "Timestamp": "2025-12-31T01:52:16Z",
+    "Action": "login",
+    "Duration": 4347
+  },
+  {
+    "StudentID": "STU000026",
+    "Timestamp": "2026-02-10T03:20:16Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000037",
+    "Timestamp": "2026-01-19T11:19:21Z",
+    "Action": "login",
+    "Duration": 5004
+  },
+  {
+    "StudentID": "STU000181",
+    "Timestamp": "2026-01-06T20:11:21Z",
+    "Action": "login",
+    "Duration": 472
+  },
+  {
+    "StudentID": "STU000160",
+    "Timestamp": "2026-02-05T04:03:03Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000117",
+    "Timestamp": "2026-01-07T02:52:50Z",
+    "Action": "login",
+    "Duration": 1728
+  },
+  {
+    "StudentID": "STU000014",
+    "Timestamp": "2026-01-30T07:10:00Z",
+    "Action": "login",
+    "Duration": 4386
+  },
+  {
+    "StudentID": "STU000040",
+    "Timestamp": "2026-01-07T17:42:10Z",
+    "Action": "login",
+    "Duration": 3036
+  },
+  {
+    "StudentID": "STU000114",
+    "Timestamp": "2026-01-09T05:42:33Z",
+    "Action": "login",
+    "Duration": 5531
+  },
+  {
+    "StudentID": "STU000107",
+    "Timestamp": "2026-02-08T21:31:08Z",
+    "Action": "login",
+    "Duration": 4983
+  },
+  {
+    "StudentID": "STU000068",
+    "Timestamp": "2026-02-21T04:42:44Z",
+    "Action": "login",
+    "Duration": 5646
+  },
+  {
+    "StudentID": "STU000108",
+    "Timestamp": "2026-01-31T00:13:49Z",
+    "Action": "login",
+    "Duration": 6433
+  },
+  {
+    "StudentID": "STU000191",
+    "Timestamp": "2026-02-16T04:46:39Z",
+    "Action": "login",
+    "Duration": 6737
+  },
+  {
+    "StudentID": "STU000036",
+    "Timestamp": "2026-01-23T20:03:08Z",
+    "Action": "login",
+    "Duration": 6075
+  },
+  {
+    "StudentID": "STU000033",
+    "Timestamp": "2026-01-18T19:32:25Z",
+    "Action": "login",
+    "Duration": 4001
+  },
+  {
+    "StudentID": "STU000030",
+    "Timestamp": "2026-02-13T11:57:26Z",
+    "Action": "login",
+    "Duration": 2588
+  },
+  {
+    "StudentID": "STU000130",
+    "Timestamp": "2026-01-30T12:57:41Z",
+    "Action": "login",
+    "Duration": 2310
+  },
+  {
+    "StudentID": "STU000070",
+    "Timestamp": "2026-02-23T20:57:34Z",
+    "Action": "login",
+    "Duration": 5671
+  },
+  {
+    "StudentID": "STU000186",
+    "Timestamp": "2026-02-19T12:17:33Z",
+    "Action": "login",
+    "Duration": 5786
+  },
+  {
+    "StudentID": "STU000152",
+    "Timestamp": "2026-01-14T02:47:31Z",
+    "Action": "login",
+    "Duration": 5246
+  },
+  {
+    "StudentID": "STU000072",
+    "Timestamp": "2026-01-18T21:55:44Z",
+    "Action": "login",
+    "Duration": 1614
+  },
+  {
+    "StudentID": "STU000064",
+    "Timestamp": "2026-02-13T10:05:40Z",
+    "Action": "login",
+    "Duration": 5408
+  },
+  {
+    "StudentID": "STU000051",
+    "Timestamp": "2025-12-30T12:03:45Z",
+    "Action": "login",
+    "Duration": 5207
+  },
+  {
+    "StudentID": "STU000016",
+    "Timestamp": "2025-12-27T14:04:57Z",
+    "Action": "login",
+    "Duration": 2279
+  },
+  {
+    "StudentID": "STU000067",
+    "Timestamp": "2026-02-05T22:46:26Z",
+    "Action": "login",
+    "Duration": -221
+  },
+  {
+    "StudentID": "STU000160",
+    "Timestamp": "2025-12-30T08:39:15Z",
+    "Action": "login",
+    "Duration": 899
+  },
+  {
+    "StudentID": "STU000057",
+    "Timestamp": "2026-02-17T06:08:03Z",
+    "Action": "login",
+    "Duration": -2280
+  },
+  {
+    "StudentID": "STU000019",
+    "Timestamp": "2026-01-04T01:25:35Z",
+    "Action": "login",
+    "Duration": 5600
+  },
+  {
+    "StudentID": "STU000042",
+    "Timestamp": "2026-02-18T03:03:36Z",
+    "Action": "login",
+    "Duration": 1983
+  },
+  {
+    "StudentID": "STU000162",
+    "Timestamp": "2026-01-31T21:34:59Z",
+    "Action": "login",
+    "Duration": 4025
+  },
+  {
+    "StudentID": "STU000123",
+    "Timestamp": "2026-01-30T01:06:49Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000054",
+    "Timestamp": "2026-01-28T12:11:40Z",
+    "Action": "login",
+    "Duration": 2875
+  },
+  {
+    "StudentID": "STU000127",
+    "Timestamp": "2026-01-08T14:45:34Z",
+    "Action": "login",
+    "Duration": 6929
+  },
+  {
+    "StudentID": "STU000020",
+    "Timestamp": "2026-01-07T07:07:47Z",
+    "Action": "login",
+    "Duration": 3724
+  },
+  {
+    "StudentID": "STU000160",
+    "Timestamp": "2026-01-16T08:42:43Z",
+    "Action": "login",
+    "Duration": 3700
+  },
+  {
+    "StudentID": "STU000109",
+    "Timestamp": "2026-01-20T17:21:15Z",
+    "Action": "login",
+    "Duration": 3255
+  },
+  {
+    "StudentID": "STU000039",
+    "Timestamp": "2026-01-31T11:43:05Z",
+    "Action": "login",
+    "Duration": 1317
+  },
+  {
+    "StudentID": "STU000168",
+    "Timestamp": "2026-02-22T14:18:44Z",
+    "Action": "login",
+    "Duration": 2725
+  },
+  {
+    "StudentID": "STU000075",
+    "Timestamp": "2026-02-17T22:21:52Z",
+    "Action": "login",
+    "Duration": 6277
+  },
+  {
+    "StudentID": "STU000192",
+    "Timestamp": "2026-01-13T12:26:40Z",
+    "Action": "login",
+    "Duration": 3563
+  },
+  {
+    "StudentID": "STU000168",
+    "Timestamp": "2026-01-31T12:26:30Z",
+    "Action": "login",
+    "Duration": 4816
+  },
+  {
+    "StudentID": "STU000025",
+    "Timestamp": "2026-02-09T12:34:42Z",
+    "Action": "login",
+    "Duration": 2715
+  },
+  {
+    "StudentID": "STU000021",
+    "Timestamp": "2026-02-17T10:45:33Z",
+    "Action": "login",
+    "Duration": 740
+  },
+  {
+    "StudentID": "STU000111",
+    "Timestamp": "2026-02-19T10:43:18Z",
+    "Action": "login",
+    "Duration": 4712
+  },
+  {
+    "StudentID": "STU000125",
+    "Timestamp": "2026-02-09T16:03:52Z",
+    "Action": "login",
+    "Duration": 2508
+  },
+  {
+    "StudentID": "STU000199",
+    "Timestamp": "2025-12-27T13:39:21Z",
+    "Action": "login",
+    "Duration": 683
+  },
+  {
+    "StudentID": "STU000080",
+    "Timestamp": "2026-01-16T08:56:06Z",
+    "Action": "login",
+    "Duration": 5483
+  },
+  {
+    "StudentID": "STU000155",
+    "Timestamp": "2026-01-03T14:23:53Z",
+    "Action": "login",
+    "Duration": 5754
+  },
+  {
+    "StudentID": "STU000078",
+    "Timestamp": "2026-02-12T16:52:47Z",
+    "Action": "login",
+    "Duration": 5999
+  },
+  {
+    "StudentID": "STU000196",
+    "Timestamp": "2026-01-27T12:10:47Z",
+    "Action": "login",
+    "Duration": 2377
+  },
+  {
+    "StudentID": "STU000037",
+    "Timestamp": "2026-01-16T21:43:59Z",
+    "Action": "login",
+    "Duration": -2932
+  },
+  {
+    "StudentID": "STU000169",
+    "Timestamp": "2026-01-27T10:07:16Z",
+    "Action": "login",
+    "Duration": 3061
+  },
+  {
+    "StudentID": "STU000031",
+    "Timestamp": "2026-01-26T23:21:15Z",
+    "Action": "login",
+    "Duration": 5870
+  },
+  {
+    "StudentID": "STU000113",
+    "Timestamp": "2026-02-19T22:30:30Z",
+    "Action": "login",
+    "Duration": 4932
+  },
+  {
+    "StudentID": "STU000176",
+    "Timestamp": "2026-01-22T18:35:25Z",
+    "Action": "login",
+    "Duration": 3648
+  },
+  {
+    "StudentID": "STU000136",
+    "Timestamp": "2026-01-25T06:09:19Z",
+    "Action": "login",
+    "Duration": 3814
+  },
+  {
+    "StudentID": "STU000082",
+    "Timestamp": "2026-01-17T03:28:01Z",
+    "Action": "login",
+    "Duration": 3333
+  },
+  {
+    "StudentID": "STU000187",
+    "Timestamp": "2026-02-14T18:45:23Z",
+    "Action": "login",
+    "Duration": 2094
+  },
+  {
+    "StudentID": "STU000022",
+    "Timestamp": "2026-01-30T18:48:39Z",
+    "Action": "login",
+    "Duration": 6847
+  },
+  {
+    "StudentID": "STU000094",
+    "Timestamp": "2025-12-29T00:11:59Z",
+    "Action": "login",
+    "Duration": 3036
+  },
+  {
+    "StudentID": "STU000174",
+    "Timestamp": "2026-02-03T01:50:22Z",
+    "Action": "login",
+    "Duration": 4850
+  },
+  {
+    "StudentID": "STU000100",
+    "Timestamp": "2026-01-14T14:17:35Z",
+    "Action": "login",
+    "Duration": 6112
+  },
+  {
+    "StudentID": "STU000145",
+    "Timestamp": "2026-01-31T10:04:52Z",
+    "Action": "login",
+    "Duration": 6589
+  },
+  {
+    "StudentID": "STU000100",
+    "Timestamp": "2026-02-17T03:36:07Z",
+    "Action": "login",
+    "Duration": 1328
+  },
+  {
+    "StudentID": "STU000152",
+    "Timestamp": "2026-02-19T07:22:23Z",
+    "Action": "login",
+    "Duration": -1453
+  },
+  {
+    "StudentID": "STU000046",
+    "Timestamp": "2026-01-04T09:06:39Z",
+    "Action": "login",
+    "Duration": 6277
+  },
+  {
+    "StudentID": "STU000117",
+    "Timestamp": "2026-01-22T23:50:24Z",
+    "Action": "login",
+    "Duration": 6710
+  },
+  {
+    "StudentID": "STU000006",
+    "Timestamp": "2026-01-17T03:31:45Z",
+    "Action": "login",
+    "Duration": 4284
+  },
+  {
+    "StudentID": "STU000015",
+    "Timestamp": "2026-02-17T11:58:04Z",
+    "Action": "login",
+    "Duration": 1359
+  },
+  {
+    "StudentID": "STU000146",
+    "Timestamp": "2026-01-24T09:27:03Z",
+    "Action": "login",
+    "Duration": 243
+  },
+  {
+    "StudentID": "STU000167",
+    "Timestamp": "2026-02-05T17:04:11Z",
+    "Action": "login",
+    "Duration": 584
+  },
+  {
+    "StudentID": "STU000149",
+    "Timestamp": "2026-02-17T18:10:34Z",
+    "Action": "login",
+    "Duration": 2562
+  },
+  {
+    "StudentID": "STU000140",
+    "Timestamp": "2026-01-03T19:50:39Z",
+    "Action": "login",
+    "Duration": 2800
+  },
+  {
+    "StudentID": "STU000021",
+    "Timestamp": "2026-01-22T05:38:23Z",
+    "Action": "login",
+    "Duration": 6097
+  },
+  {
+    "StudentID": "STU000027",
+    "Timestamp": "2026-01-26T03:13:34Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000022",
+    "Timestamp": "2025-12-29T04:29:35Z",
+    "Action": "login",
+    "Duration": 5254
+  },
+  {
+    "StudentID": "STU000168",
+    "Timestamp": "2026-01-09T15:15:44Z",
+    "Action": "login",
+    "Duration": 858
+  },
+  {
+    "StudentID": "STU000191",
+    "Timestamp": "2026-02-05T15:27:17Z",
+    "Action": "login",
+    "Duration": 2070
+  },
+  {
+    "StudentID": "STU000183",
+    "Timestamp": "2026-01-17T01:41:16Z",
+    "Action": "login",
+    "Duration": 4065
+  },
+  {
+    "StudentID": "STU000196",
+    "Timestamp": "2026-02-15T07:18:42Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000087",
+    "Timestamp": "2026-02-09T05:42:48Z",
+    "Action": "login",
+    "Duration": 3290
+  },
+  {
+    "StudentID": "STU000090",
+    "Timestamp": "2026-01-28T11:09:54Z",
+    "Action": "login",
+    "Duration": 6673
+  },
+  {
+    "StudentID": "STU000086",
+    "Timestamp": "2026-01-08T22:34:21Z",
+    "Action": "login",
+    "Duration": 4104
+  },
+  {
+    "StudentID": "STU000125",
+    "Timestamp": "2026-02-16T20:05:42Z",
+    "Action": "login",
+    "Duration": -6593
+  },
+  {
+    "StudentID": "STU000185",
+    "Timestamp": "2026-01-02T16:51:58Z",
+    "Action": "login",
+    "Duration": 5861
+  },
+  {
+    "StudentID": "STU000159",
+    "Timestamp": "2025-12-31T03:45:03Z",
+    "Action": "login",
+    "Duration": 3423
+  },
+  {
+    "StudentID": "STU000194",
+    "Timestamp": "2026-01-29T13:37:00Z",
+    "Action": "login",
+    "Duration": 7051
+  },
+  {
+    "StudentID": "STU000001",
+    "Timestamp": "2026-02-01T08:45:05Z",
+    "Action": "login",
+    "Duration": 6890
+  },
+  {
+    "StudentID": "STU000023",
+    "Timestamp": "2026-02-09T18:44:09Z",
+    "Action": "login",
+    "Duration": 4494
+  },
+  {
+    "StudentID": "STU000164",
+    "Timestamp": "2025-12-29T00:44:11Z",
+    "Action": "login",
+    "Duration": 4351
+  },
+  {
+    "StudentID": "STU000093",
+    "Timestamp": "2025-12-27T15:38:59Z",
+    "Action": "login",
+    "Duration": 6632
+  },
+  {
+    "StudentID": "STU000029",
+    "Timestamp": "2026-02-05T14:25:37Z",
+    "Action": "login",
+    "Duration": 3504
+  },
+  {
+    "StudentID": "STU000038",
+    "Timestamp": "2026-01-19T12:34:20Z",
+    "Action": "login",
+    "Duration": 6132
+  },
+  {
+    "StudentID": "STU000042",
+    "Timestamp": "2026-02-01T03:01:58Z",
+    "Action": "login",
+    "Duration": 5663
+  },
+  {
+    "StudentID": "STU000043",
+    "Timestamp": "2026-01-26T19:42:22Z",
+    "Action": "login",
+    "Duration": 1734
+  },
+  {
+    "StudentID": "STU000100",
+    "Timestamp": "2026-02-05T22:11:47Z",
+    "Action": "login",
+    "Duration": 4394
+  },
+  {
+    "StudentID": "STU000075",
+    "Timestamp": "2026-01-22T06:33:43Z",
+    "Action": "login",
+    "Duration": 545
+  },
+  {
+    "StudentID": "STU000121",
+    "Timestamp": "2026-01-25T14:43:49Z",
+    "Action": "login",
+    "Duration": 6046
+  },
+  {
+    "StudentID": "STU000030",
+    "Timestamp": "2026-01-25T03:12:26Z",
+    "Action": "login",
+    "Duration": 5368
+  },
+  {
+    "StudentID": "STU000040",
+    "Timestamp": "2026-01-13T02:06:40Z",
+    "Action": "login",
+    "Duration": 570
+  },
+  {
+    "StudentID": "STU000193",
+    "Timestamp": "2026-02-09T04:59:22Z",
+    "Action": "login",
+    "Duration": 200
+  },
+  {
+    "StudentID": "STU000150",
+    "Timestamp": "2026-02-11T08:59:44Z",
+    "Action": "login",
+    "Duration": 6616
+  },
+  {
+    "StudentID": "STU000010",
+    "Timestamp": "2026-01-26T00:17:53Z",
+    "Action": "login",
+    "Duration": 950
+  },
+  {
+    "StudentID": "STU000051",
+    "Timestamp": "2026-01-13T14:00:43Z",
+    "Action": "login",
+    "Duration": -2944
+  },
+  {
+    "StudentID": "STU000056",
+    "Timestamp": "2026-02-21T18:57:32Z",
+    "Action": "login",
+    "Duration": 1988
+  },
+  {
+    "StudentID": "STU000154",
+    "Timestamp": "2026-02-10T11:38:17Z",
+    "Action": "login",
+    "Duration": 4932
+  },
+  {
+    "StudentID": "STU000131",
+    "Timestamp": "2026-01-17T09:51:55Z",
+    "Action": "login",
+    "Duration": 3680
+  },
+  {
+    "StudentID": "STU000048",
+    "Timestamp": "2026-01-22T22:55:27Z",
+    "Action": "login",
+    "Duration": 3357
+  },
+  {
+    "StudentID": "STU000045",
+    "Timestamp": "2026-01-25T22:23:10Z",
+    "Action": "login",
+    "Duration": 5194
+  },
+  {
+    "StudentID": "STU000141",
+    "Timestamp": "2026-02-18T02:33:07Z",
+    "Action": "login",
+    "Duration": 3987
+  },
+  {
+    "StudentID": "STU000067",
+    "Timestamp": "2026-02-11T17:34:31Z",
+    "Action": "login",
+    "Duration": 3358
+  },
+  {
+    "StudentID": "STU000088",
+    "Timestamp": "2026-02-17T19:25:08Z",
+    "Action": "login",
+    "Duration": 6381
+  },
+  {
+    "StudentID": "STU000024",
+    "Timestamp": "2026-02-11T12:34:24Z",
+    "Action": "login",
+    "Duration": 7126
+  },
+  {
+    "StudentID": "STU000057",
+    "Timestamp": "2026-02-03T10:43:52Z",
+    "Action": "login",
+    "Duration": 467
+  },
+  {
+    "StudentID": "STU000056",
+    "Timestamp": "2026-01-08T16:55:34Z",
+    "Action": "login",
+    "Duration": 6625
+  },
+  {
+    "StudentID": "STU000099",
+    "Timestamp": "2026-02-15T21:22:02Z",
+    "Action": "login",
+    "Duration": 6570
+  },
+  {
+    "StudentID": "STU000133",
+    "Timestamp": "2026-01-22T07:45:02Z",
+    "Action": "login",
+    "Duration": 6512
+  },
+  {
+    "StudentID": "STU000015",
+    "Timestamp": "2026-01-18T17:40:59Z",
+    "Action": "login",
+    "Duration": 149
+  },
+  {
+    "StudentID": "STU000121",
+    "Timestamp": "2026-01-31T17:48:04Z",
+    "Action": "login",
+    "Duration": 3746
+  },
+  {
+    "StudentID": "STU000064",
+    "Timestamp": "2026-02-05T14:01:30Z",
+    "Action": "login",
+    "Duration": 5024
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-02-05T00:49:23Z",
+    "Action": "login",
+    "Duration": 1345
+  },
+  {
+    "StudentID": "STU000198",
+    "Timestamp": "2026-01-26T21:51:34Z",
+    "Action": "login",
+    "Duration": 1245
+  },
+  {
+    "StudentID": "STU000067",
+    "Timestamp": "2026-02-14T18:39:42Z",
+    "Action": "login",
+    "Duration": 1134
+  },
+  {
+    "StudentID": "STU000164",
+    "Timestamp": "2026-01-21T13:00:50Z",
+    "Action": "login",
+    "Duration": 4286
+  },
+  {
+    "StudentID": "STU000137",
+    "Timestamp": "2025-12-31T19:21:52Z",
+    "Action": "login",
+    "Duration": 1294
+  },
+  {
+    "StudentID": "STU000147",
+    "Timestamp": "2026-01-12T23:28:12Z",
+    "Action": "login",
+    "Duration": 71
+  },
+  {
+    "StudentID": "STU000053",
+    "Timestamp": "2026-01-10T03:15:22Z",
+    "Action": "login",
+    "Duration": 6794
+  },
+  {
+    "StudentID": "STU000033",
+    "Timestamp": "2026-01-03T16:04:12Z",
+    "Action": "login",
+    "Duration": 2941
+  },
+  {
+    "StudentID": "STU000070",
+    "Timestamp": "2026-02-24T08:44:15Z",
+    "Action": "login",
+    "Duration": 5929
+  },
+  {
+    "StudentID": "STU000136",
+    "Timestamp": "2026-01-05T02:25:04Z",
+    "Action": "login",
+    "Duration": 3992
+  },
+  {
+    "StudentID": "STU000178",
+    "Timestamp": "2026-02-10T04:04:05Z",
+    "Action": "login",
+    "Duration": 738
+  },
+  {
+    "StudentID": "STU000192",
+    "Timestamp": "2026-02-21T14:57:27Z",
+    "Action": "login",
+    "Duration": 4511
+  },
+  {
+    "StudentID": "STU000130",
+    "Timestamp": "2026-01-25T03:25:41Z",
+    "Action": "login",
+    "Duration": 215
+  },
+  {
+    "StudentID": "STU000049",
+    "Timestamp": "2026-02-05T03:36:51Z",
+    "Action": "login",
+    "Duration": 1641
+  },
+  {
+    "StudentID": "STU000175",
+    "Timestamp": "2026-01-04T11:55:13Z",
+    "Action": "login",
+    "Duration": 6461
+  },
+  {
+    "StudentID": "STU000113",
+    "Timestamp": "2026-01-15T21:37:44Z",
+    "Action": "login",
+    "Duration": 364
+  },
+  {
+    "StudentID": "STU000140",
+    "Timestamp": "2026-02-04T18:42:38Z",
+    "Action": "login",
+    "Duration": 4366
+  },
+  {
+    "StudentID": "STU000127",
+    "Timestamp": "2026-01-10T23:07:26Z",
+    "Action": "login",
+    "Duration": 6875
+  },
+  {
+    "StudentID": "STU000080",
+    "Timestamp": "2026-01-26T08:33:53Z",
+    "Action": "login",
+    "Duration": 2605
+  },
+  {
+    "StudentID": "STU000104",
+    "Timestamp": "2026-01-03T01:09:13Z",
+    "Action": "login",
+    "Duration": 4617
+  },
+  {
+    "StudentID": "STU000079",
+    "Timestamp": "2026-02-10T00:43:07Z",
+    "Action": "login",
+    "Duration": 5525
+  },
+  {
+    "StudentID": "STU000184",
+    "Timestamp": "2026-01-02T04:13:04Z",
+    "Action": "login",
+    "Duration": 3006
+  },
+  {
+    "StudentID": "STU000020",
+    "Timestamp": "2026-01-09T07:31:01Z",
+    "Action": "login",
+    "Duration": 926
+  },
+  {
+    "StudentID": "STU000171",
+    "Timestamp": "2026-02-02T22:38:22Z",
+    "Action": "login",
+    "Duration": 5596
+  },
+  {
+    "StudentID": "STU000119",
+    "Timestamp": "2026-01-07T12:02:06Z",
+    "Action": "login",
+    "Duration": 5417
+  },
+  {
+    "StudentID": "STU000114",
+    "Timestamp": "2025-12-27T20:46:33Z",
+    "Action": "login",
+    "Duration": 7135
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2026-02-10T19:25:47Z",
+    "Action": "login",
+    "Duration": 2005
+  },
+  {
+    "StudentID": "STU000076",
+    "Timestamp": "2026-02-19T10:29:16Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000030",
+    "Timestamp": "2026-02-09T03:25:28Z",
+    "Action": "login",
+    "Duration": 6382
+  },
+  {
+    "StudentID": "STU000003",
+    "Timestamp": "2026-01-15T17:43:06Z",
+    "Action": "login",
+    "Duration": 5106
+  },
+  {
+    "StudentID": "STU000039",
+    "Timestamp": "2026-01-23T20:40:07Z",
+    "Action": "login",
+    "Duration": 5202
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2026-02-17T01:45:07Z",
+    "Action": "login",
+    "Duration": 6201
+  },
+  {
+    "StudentID": "STU000077",
+    "Timestamp": "2026-01-28T10:10:38Z",
+    "Action": "login",
+    "Duration": 6244
+  },
+  {
+    "StudentID": "STU000101",
+    "Timestamp": "2026-02-18T14:36:20Z",
+    "Action": "login",
+    "Duration": 5521
+  },
+  {
+    "StudentID": "STU000023",
+    "Timestamp": "2026-01-20T13:34:00Z",
+    "Action": "login",
+    "Duration": 1605
+  },
+  {
+    "StudentID": "STU000052",
+    "Timestamp": "2026-02-01T05:25:37Z",
+    "Action": "login",
+    "Duration": 6051
+  },
+  {
+    "StudentID": "STU000029",
+    "Timestamp": "2026-01-27T15:33:19Z",
+    "Action": "login",
+    "Duration": 2597
+  },
+  {
+    "StudentID": "STU000071",
+    "Timestamp": "2026-02-19T07:26:27Z",
+    "Action": "login",
+    "Duration": 3908
+  },
+  {
+    "StudentID": "STU000186",
+    "Timestamp": "2026-01-27T20:49:21Z",
+    "Action": "login",
+    "Duration": 3720
+  },
+  {
+    "StudentID": "STU000098",
+    "Timestamp": "2026-01-04T15:00:57Z",
+    "Action": "login",
+    "Duration": 894
+  },
+  {
+    "StudentID": "STU000037",
+    "Timestamp": "2026-01-04T19:57:43Z",
+    "Action": "login",
+    "Duration": 1136
+  },
+  {
+    "StudentID": "STU000174",
+    "Timestamp": "2026-01-13T01:40:20Z",
+    "Action": "login",
+    "Duration": 1533
+  },
+  {
+    "StudentID": "STU000050",
+    "Timestamp": "2026-02-03T17:22:50Z",
+    "Action": "login",
+    "Duration": -299
+  },
+  {
+    "StudentID": "STU000119",
+    "Timestamp": "2026-02-22T05:11:08Z",
+    "Action": "login",
+    "Duration": 5826
+  },
+  {
+    "StudentID": "STU000024",
+    "Timestamp": "2026-01-05T10:01:34Z",
+    "Action": "login",
+    "Duration": 1916
+  },
+  {
+    "StudentID": "STU000009",
+    "Timestamp": "2026-01-10T22:02:19Z",
+    "Action": "login",
+    "Duration": 1076
+  },
+  {
+    "StudentID": "STU000112",
+    "Timestamp": "2026-02-04T04:00:39Z",
+    "Action": "login",
+    "Duration": 6377
+  },
+  {
+    "StudentID": "STU000019",
+    "Timestamp": "2026-01-28T20:06:59Z",
+    "Action": "login",
+    "Duration": 6804
+  },
+  {
+    "StudentID": "STU000110",
+    "Timestamp": "2026-02-14T08:02:10Z",
+    "Action": "login",
+    "Duration": 1199
+  },
+  {
+    "StudentID": "STU000166",
+    "Timestamp": "2026-01-15T14:44:35Z",
+    "Action": "login",
+    "Duration": 6342
+  },
+  {
+    "StudentID": "STU000038",
+    "Timestamp": "2026-02-02T03:19:14Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000124",
+    "Timestamp": "2026-01-27T20:14:41Z",
+    "Action": "login",
+    "Duration": 3436
+  },
+  {
+    "StudentID": "STU000160",
+    "Timestamp": "2025-12-28T03:56:47Z",
+    "Action": "login",
+    "Duration": 6015
+  },
+  {
+    "StudentID": "STU000103",
+    "Timestamp": "2026-02-24T04:37:02Z",
+    "Action": "login",
+    "Duration": 5793
+  },
+  {
+    "StudentID": "STU000082",
+    "Timestamp": "2026-01-19T11:00:48Z",
+    "Action": "login",
+    "Duration": 5468
+  },
+  {
+    "StudentID": "STU000156",
+    "Timestamp": "2026-02-16T02:44:26Z",
+    "Action": "login",
+    "Duration": 211
+  },
+  {
+    "StudentID": "STU000067",
+    "Timestamp": "2026-01-27T19:19:27Z",
+    "Action": "login",
+    "Duration": 1606
+  },
+  {
+    "StudentID": "STU000088",
+    "Timestamp": "2026-01-25T10:50:50Z",
+    "Action": "login",
+    "Duration": 5390
+  },
+  {
+    "StudentID": "STU000113",
+    "Timestamp": "2026-01-05T23:38:52Z",
+    "Action": "login",
+    "Duration": 4624
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2026-01-15T13:24:50Z",
+    "Action": "login",
+    "Duration": 4232
+  },
+  {
+    "StudentID": "STU000086",
+    "Timestamp": "2026-01-24T03:51:14Z",
+    "Action": "login",
+    "Duration": -6760
+  },
+  {
+    "StudentID": "STU000027",
+    "Timestamp": "2026-02-24T00:45:16Z",
+    "Action": "login",
+    "Duration": 5904
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-01-20T07:34:59Z",
+    "Action": "login",
+    "Duration": 6339
+  },
+  {
+    "StudentID": "STU000138",
+    "Timestamp": "2026-01-24T15:31:25Z",
+    "Action": "login",
+    "Duration": 4551
+  },
+  {
+    "StudentID": "STU000060",
+    "Timestamp": "2026-01-29T21:31:44Z",
+    "Action": "login",
+    "Duration": 5073
+  },
+  {
+    "StudentID": "STU000129",
+    "Timestamp": "2026-02-14T12:25:03Z",
+    "Action": "login",
+    "Duration": 1221
+  },
+  {
+    "StudentID": "STU000147",
+    "Timestamp": "2026-01-14T21:46:13Z",
+    "Action": "login",
+    "Duration": 4287
+  },
+  {
+    "StudentID": "STU000184",
+    "Timestamp": "2026-01-14T19:31:08Z",
+    "Action": "login",
+    "Duration": 4707
+  },
+  {
+    "StudentID": "STU000007",
+    "Timestamp": "2026-01-14T21:08:27Z",
+    "Action": "login",
+    "Duration": 6422
+  },
+  {
+    "StudentID": "STU000022",
+    "Timestamp": "2026-01-08T21:32:50Z",
+    "Action": "login",
+    "Duration": 2063
+  },
+  {
+    "StudentID": "STU000123",
+    "Timestamp": "2026-02-20T15:18:49Z",
+    "Action": "login",
+    "Duration": 3480
+  },
+  {
+    "StudentID": "STU000179",
+    "Timestamp": "2026-01-28T01:17:44Z",
+    "Action": "login",
+    "Duration": 2756
+  },
+  {
+    "StudentID": "STU000024",
+    "Timestamp": "2026-01-30T17:39:24Z",
+    "Action": "login",
+    "Duration": 2240
+  },
+  {
+    "StudentID": "STU000119",
+    "Timestamp": "2026-01-07T17:00:23Z",
+    "Action": "login",
+    "Duration": 3765
+  },
+  {
+    "StudentID": "STU000187",
+    "Timestamp": "2026-01-08T19:59:03Z",
+    "Action": "login",
+    "Duration": 2014
+  },
+  {
+    "StudentID": "STU000146",
+    "Timestamp": "2026-02-17T10:16:33Z",
+    "Action": "login",
+    "Duration": 4534
+  },
+  {
+    "StudentID": "STU000144",
+    "Timestamp": "2026-01-01T20:10:16Z",
+    "Action": "login",
+    "Duration": 4650
+  },
+  {
+    "StudentID": "STU000068",
+    "Timestamp": "2026-01-12T00:43:00Z",
+    "Action": "login",
+    "Duration": 6168
+  },
+  {
+    "StudentID": "STU000086",
+    "Timestamp": "2026-02-23T01:36:47Z",
+    "Action": "login",
+    "Duration": 1253
+  },
+  {
+    "StudentID": "STU000032",
+    "Timestamp": "2025-12-27T00:51:16Z",
+    "Action": "login",
+    "Duration": 2424
+  },
+  {
+    "StudentID": "STU000176",
+    "Timestamp": "2026-01-30T23:19:50Z",
+    "Action": "login",
+    "Duration": 2033
+  },
+  {
+    "StudentID": "STU000195",
+    "Timestamp": "2026-02-20T08:33:03Z",
+    "Action": "login",
+    "Duration": -2975
+  },
+  {
+    "StudentID": "STU000043",
+    "Timestamp": "2026-01-13T16:25:16Z",
+    "Action": "login",
+    "Duration": 4955
+  },
+  {
+    "StudentID": "STU000141",
+    "Timestamp": "2026-01-03T01:43:39Z",
+    "Action": "login",
+    "Duration": 3782
+  },
+  {
+    "StudentID": "STU000009",
+    "Timestamp": "2026-02-03T19:58:11Z",
+    "Action": "login",
+    "Duration": 1535
+  },
+  {
+    "StudentID": "STU000169",
+    "Timestamp": "2026-01-09T02:09:03Z",
+    "Action": "login",
+    "Duration": 2580
+  },
+  {
+    "StudentID": "STU000194",
+    "Timestamp": "2026-02-01T17:17:30Z",
+    "Action": "login",
+    "Duration": 5099
+  },
+  {
+    "StudentID": "STU000152",
+    "Timestamp": "2025-12-28T06:05:55Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-01-15T00:57:06Z",
+    "Action": "login",
+    "Duration": 3435
+  },
+  {
+    "StudentID": "STU000120",
+    "Timestamp": "2025-12-29T21:02:26Z",
+    "Action": "login",
+    "Duration": 1231
+  },
+  {
+    "StudentID": "STU000136",
+    "Timestamp": "2026-02-02T04:19:40Z",
+    "Action": "login",
+    "Duration": 1028
+  },
+  {
+    "StudentID": "STU000146",
+    "Timestamp": "2026-02-04T01:25:52Z",
+    "Action": "login",
+    "Duration": 1482
+  },
+  {
+    "StudentID": "STU000087",
+    "Timestamp": "2026-02-15T03:09:21Z",
+    "Action": "login",
+    "Duration": 1137
+  },
+  {
+    "StudentID": "STU000068",
+    "Timestamp": "2026-01-19T08:52:16Z",
+    "Action": "login",
+    "Duration": 4713
+  },
+  {
+    "StudentID": "STU000086",
+    "Timestamp": "2025-12-31T20:36:13Z",
+    "Action": "login",
+    "Duration": 5316
+  },
+  {
+    "StudentID": "STU000010",
+    "Timestamp": "2026-01-09T17:17:16Z",
+    "Action": "login",
+    "Duration": 3362
+  },
+  {
+    "StudentID": "STU000128",
+    "Timestamp": "2026-02-22T22:19:16Z",
+    "Action": "login",
+    "Duration": 899
+  },
+  {
+    "StudentID": "STU000121",
+    "Timestamp": "2026-01-29T04:56:54Z",
+    "Action": "login",
+    "Duration": 3430
+  },
+  {
+    "StudentID": "STU000160",
+    "Timestamp": "2026-02-19T12:01:30Z",
+    "Action": "login",
+    "Duration": 6269
+  },
+  {
+    "StudentID": "STU000105",
+    "Timestamp": "2026-01-23T00:06:04Z",
+    "Action": "login",
+    "Duration": 4039
+  },
+  {
+    "StudentID": "STU000119",
+    "Timestamp": "2026-02-04T09:05:21Z",
+    "Action": "login",
+    "Duration": 6819
+  },
+  {
+    "StudentID": "STU000112",
+    "Timestamp": "2026-01-07T01:29:32Z",
+    "Action": "login",
+    "Duration": 4696
+  },
+  {
+    "StudentID": "STU000030",
+    "Timestamp": "2026-02-15T17:36:02Z",
+    "Action": "login",
+    "Duration": 2766
+  },
+  {
+    "StudentID": "STU000135",
+    "Timestamp": "2026-02-15T05:16:01Z",
+    "Action": "login",
+    "Duration": 3600
+  },
+  {
+    "StudentID": "STU000108",
+    "Timestamp": "2025-12-29T00:25:15Z",
+    "Action": "login",
+    "Duration": 2687
+  },
+  {
+    "StudentID": "STU000014",
+    "Timestamp": "2026-01-24T09:50:21Z",
+    "Action": "login",
+    "Duration": 6003
+  },
+  {
+    "StudentID": "STU000158",
+    "Timestamp": "2026-02-06T17:28:46Z",
+    "Action": "login",
+    "Duration": 6056
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2026-02-22T16:19:43Z",
+    "Action": "login",
+    "Duration": 2697
+  },
+  {
+    "StudentID": "STU000193",
+    "Timestamp": "2026-01-25T06:07:38Z",
+    "Action": "login",
+    "Duration": 4921
+  },
+  {
+    "StudentID": "STU000018",
+    "Timestamp": "2026-01-19T09:21:42Z",
+    "Action": "login",
+    "Duration": 1079
+  },
+  {
+    "StudentID": "STU000115",
+    "Timestamp": "2026-01-19T04:42:42Z",
+    "Action": "login",
+    "Duration": 4177
+  },
+  {
+    "StudentID": "STU000102",
+    "Timestamp": "2025-12-31T17:05:26Z",
+    "Action": "login",
+    "Duration": 3957
+  },
+  {
+    "StudentID": "STU000178",
+    "Timestamp": "2026-01-05T21:32:22Z",
+    "Action": "login",
+    "Duration": 4370
+  },
+  {
+    "StudentID": "STU000062",
+    "Timestamp": "2026-02-17T13:53:57Z",
+    "Action": "login",
+    "Duration": 2569
+  },
+  {
+    "StudentID": "STU000169",
+    "Timestamp": "2026-02-03T01:38:45Z",
+    "Action": "login",
+    "Duration": 1992
+  },
+  {
+    "StudentID": "STU000018",
+    "Timestamp": "2026-01-31T11:18:06Z",
+    "Action": "login",
+    "Duration": 7158
+  },
+  {
+    "StudentID": "STU000140",
+    "Timestamp": "2026-02-05T13:56:30Z",
+    "Action": "login",
+    "Duration": 4679
+  },
+  {
+    "StudentID": "STU000043",
+    "Timestamp": "2026-01-17T04:47:08Z",
+    "Action": "login",
+    "Duration": 5380
+  },
+  {
+    "StudentID": "STU000192",
+    "Timestamp": "2026-02-05T14:20:08Z",
+    "Action": "login",
+    "Duration": 4703
+  },
+  {
+    "StudentID": "STU000032",
+    "Timestamp": "2026-01-02T15:10:16Z",
+    "Action": "login",
+    "Duration": 867
+  },
+  {
+    "StudentID": "STU000134",
+    "Timestamp": "2026-01-08T06:49:25Z",
+    "Action": "login",
+    "Duration": 1074
+  },
+  {
+    "StudentID": "STU000138",
+    "Timestamp": "2026-02-20T13:55:00Z",
+    "Action": "login",
+    "Duration": 3772
+  },
+  {
+    "StudentID": "STU000001",
+    "Timestamp": "2026-01-24T09:58:48Z",
+    "Action": "login",
+    "Duration": 2058
+  },
+  {
+    "StudentID": "STU000187",
+    "Timestamp": "2026-01-24T17:20:46Z",
+    "Action": "login",
+    "Duration": 255
+  },
+  {
+    "StudentID": "STU000084",
+    "Timestamp": "2026-01-12T08:49:17Z",
+    "Action": "login",
+    "Duration": 573
+  },
+  {
+    "StudentID": "STU000113",
+    "Timestamp": "2026-02-08T08:40:02Z",
+    "Action": "login",
+    "Duration": 6740
+  },
+  {
+    "StudentID": "STU000136",
+    "Timestamp": "2026-02-03T05:40:23Z",
+    "Action": "login",
+    "Duration": 1217
+  },
+  {
+    "StudentID": "STU000092",
+    "Timestamp": "2026-02-21T12:20:13Z",
+    "Action": "login",
+    "Duration": 1950
+  },
+  {
+    "StudentID": "STU000012",
+    "Timestamp": "2026-01-25T09:33:20Z",
+    "Action": "login",
+    "Duration": 315
+  },
+  {
+    "StudentID": "STU000117",
+    "Timestamp": "2026-01-26T03:10:29Z",
+    "Action": "login",
+    "Duration": 2581
+  },
+  {
+    "StudentID": "STU000084",
+    "Timestamp": "2026-02-13T01:24:01Z",
+    "Action": "login",
+    "Duration": 1233
+  },
+  {
+    "StudentID": "STU000199",
+    "Timestamp": "2026-02-10T13:20:06Z",
+    "Action": "login",
+    "Duration": 1751
+  },
+  {
+    "StudentID": "STU000052",
+    "Timestamp": "2026-01-24T08:12:50Z",
+    "Action": "login",
+    "Duration": 7096
+  },
+  {
+    "StudentID": "STU000178",
+    "Timestamp": "2026-01-01T09:23:32Z",
+    "Action": "login",
+    "Duration": 1661
+  },
+  {
+    "StudentID": "STU000081",
+    "Timestamp": "2026-01-30T01:14:28Z",
+    "Action": "login",
+    "Duration": 3930
+  },
+  {
+    "StudentID": "STU000005",
+    "Timestamp": "2026-01-12T08:31:29Z",
+    "Action": "login",
+    "Duration": 5265
+  },
+  {
+    "StudentID": "STU000179",
+    "Timestamp": "2026-02-19T00:30:01Z",
+    "Action": "login",
+    "Duration": 1714
+  },
+  {
+    "StudentID": "STU000137",
+    "Timestamp": "2026-01-18T14:25:41Z",
+    "Action": "login",
+    "Duration": 1628
+  },
+  {
+    "StudentID": "STU000013",
+    "Timestamp": "2026-01-05T23:14:07Z",
+    "Action": "login",
+    "Duration": 2567
+  },
+  {
+    "StudentID": "STU000186",
+    "Timestamp": "2026-01-26T01:19:01Z",
+    "Action": "login",
+    "Duration": -2244
+  },
+  {
+    "StudentID": "STU000108",
+    "Timestamp": "2026-01-08T18:17:42Z",
+    "Action": "login",
+    "Duration": 2803
+  },
+  {
+    "StudentID": "STU000179",
+    "Timestamp": "2026-02-07T21:17:23Z",
+    "Action": "login",
+    "Duration": 3461
+  },
+  {
+    "StudentID": "STU000021",
+    "Timestamp": "2026-01-12T02:43:04Z",
+    "Action": "login",
+    "Duration": 1888
+  },
+  {
+    "StudentID": "STU000079",
+    "Timestamp": "2026-01-07T09:09:18Z",
+    "Action": "login",
+    "Duration": 5880
+  },
+  {
+    "StudentID": "STU000177",
+    "Timestamp": "2026-01-14T17:47:58Z",
+    "Action": "login",
+    "Duration": 2263
+  },
+  {
+    "StudentID": "STU000047",
+    "Timestamp": "2026-01-18T12:37:48Z",
+    "Action": "login",
+    "Duration": 4167
+  },
+  {
+    "StudentID": "STU000171",
+    "Timestamp": "2026-01-24T08:28:45Z",
+    "Action": "login",
+    "Duration": 6535
+  },
+  {
+    "StudentID": "STU000070",
+    "Timestamp": "2026-01-31T20:01:38Z",
+    "Action": "login",
+    "Duration": 6644
+  },
+  {
+    "StudentID": "STU000170",
+    "Timestamp": "2026-02-15T13:57:44Z",
+    "Action": "login",
+    "Duration": 1008
+  },
+  {
+    "StudentID": "STU000152",
+    "Timestamp": "2026-02-14T18:09:58Z",
+    "Action": "login",
+    "Duration": 1935
+  },
+  {
+    "StudentID": "STU000078",
+    "Timestamp": "2026-01-13T04:44:47Z",
+    "Action": "login",
+    "Duration": 5524
+  },
+  {
+    "StudentID": "STU000058",
+    "Timestamp": "2026-01-22T13:04:27Z",
+    "Action": "login",
+    "Duration": 1145
+  },
+  {
+    "StudentID": "STU000164",
+    "Timestamp": "2026-01-04T09:40:45Z",
+    "Action": "login",
+    "Duration": 3850
+  },
+  {
+    "StudentID": "STU000020",
+    "Timestamp": "2026-02-07T10:04:38Z",
+    "Action": "login",
+    "Duration": 4387
+  },
+  {
+    "StudentID": "STU000019",
+    "Timestamp": "2026-02-16T04:53:06Z",
+    "Action": "login",
+    "Duration": 431
+  },
+  {
+    "StudentID": "STU000002",
+    "Timestamp": "2026-02-22T21:24:14Z",
+    "Action": "login",
+    "Duration": 4865
+  },
+  {
+    "StudentID": "STU000073",
+    "Timestamp": "2026-02-16T19:53:47Z",
+    "Action": "login",
+    "Duration": 2115
+  },
+  {
+    "StudentID": "STU000109",
+    "Timestamp": "2026-02-19T20:50:58Z",
+    "Action": "login",
+    "Duration": 774
+  },
+  {
+    "StudentID": "STU000043",
+    "Timestamp": "2026-01-23T08:27:31Z",
+    "Action": "login",
+    "Duration": 6250
+  },
+  {
+    "StudentID": "STU000049",
+    "Timestamp": "2026-01-19T12:59:15Z",
+    "Action": "login",
+    "Duration": 1529
+  },
+  {
+    "StudentID": "STU000072",
+    "Timestamp": "2026-02-17T21:10:44Z",
+    "Action": "login",
+    "Duration": 296
+  },
+  {
+    "StudentID": "STU000048",
+    "Timestamp": "2026-01-10T07:19:42Z",
+    "Action": "login",
+    "Duration": 335
+  },
+  {
+    "StudentID": "STU000160",
+    "Timestamp": "2026-02-09T11:41:01Z",
+    "Action": "login",
+    "Duration": 6208
+  },
+  {
+    "StudentID": "STU000150",
+    "Timestamp": "2026-02-02T00:26:33Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000001",
+    "Timestamp": "2026-02-13T04:51:16Z",
+    "Action": "login",
+    "Duration": 553
+  },
+  {
+    "StudentID": "STU000047",
+    "Timestamp": "2026-01-01T21:11:46Z",
+    "Action": "login",
+    "Duration": 4614
+  },
+  {
+    "StudentID": "STU000199",
+    "Timestamp": "2026-01-30T13:59:03Z",
+    "Action": "login",
+    "Duration": 2688
+  },
+  {
+    "StudentID": "STU000169",
+    "Timestamp": "2026-02-11T14:37:27Z",
+    "Action": "login",
+    "Duration": 6474
+  },
+  {
+    "StudentID": "STU000009",
+    "Timestamp": "2026-02-14T20:04:57Z",
+    "Action": "login",
+    "Duration": 2447
+  },
+  {
+    "StudentID": "STU000130",
+    "Timestamp": "2026-02-15T04:54:20Z",
+    "Action": "login",
+    "Duration": 6157
+  },
+  {
+    "StudentID": "STU000137",
+    "Timestamp": "2026-01-12T13:16:16Z",
+    "Action": "login",
+    "Duration": 4925
+  },
+  {
+    "StudentID": "STU000200",
+    "Timestamp": "2026-01-11T16:53:18Z",
+    "Action": "login",
+    "Duration": 978
+  },
+  {
+    "StudentID": "STU000156",
+    "Timestamp": "2026-02-06T22:57:05Z",
+    "Action": "login",
+    "Duration": 1987
+  },
+  {
+    "StudentID": "STU000172",
+    "Timestamp": "2026-02-07T10:17:11Z",
+    "Action": "login",
+    "Duration": 4547
+  },
+  {
+    "StudentID": "STU000198",
+    "Timestamp": "2026-01-20T12:54:33Z",
+    "Action": "login",
+    "Duration": 6503
+  },
+  {
+    "StudentID": "STU000184",
+    "Timestamp": "2026-01-18T13:46:44Z",
+    "Action": "login",
+    "Duration": 2187
+  },
+  {
+    "StudentID": "STU000126",
+    "Timestamp": "2026-02-17T11:59:05Z",
+    "Action": "login",
+    "Duration": 1872
+  },
+  {
+    "StudentID": "STU000149",
+    "Timestamp": "2026-02-23T05:47:39Z",
+    "Action": "login",
+    "Duration": 4147
+  },
+  {
+    "StudentID": "STU000067",
+    "Timestamp": "2025-12-30T02:20:06Z",
+    "Action": "login",
+    "Duration": 1718
+  },
+  {
+    "StudentID": "STU000153",
+    "Timestamp": "2025-12-31T18:22:26Z",
+    "Action": "login",
+    "Duration": 4751
+  },
+  {
+    "StudentID": "STU000115",
+    "Timestamp": "2026-01-13T03:31:10Z",
+    "Action": "login",
+    "Duration": 2722
+  },
+  {
+    "StudentID": "STU000039",
+    "Timestamp": "2026-02-23T17:26:45Z",
+    "Action": "login",
+    "Duration": 205
+  },
+  {
+    "StudentID": "STU000156",
+    "Timestamp": "2026-02-12T20:00:35Z",
+    "Action": "login",
+    "Duration": 6664
+  },
+  {
+    "StudentID": "STU000112",
+    "Timestamp": "2026-02-13T13:44:25Z",
+    "Action": "login",
+    "Duration": 3678
+  },
+  {
+    "StudentID": "STU000186",
+    "Timestamp": "2026-01-21T04:42:35Z",
+    "Action": "login",
+    "Duration": 7077
+  },
+  {
+    "StudentID": "STU000008",
+    "Timestamp": "2026-01-02T17:01:23Z",
+    "Action": "login",
+    "Duration": 996
+  },
+  {
+    "StudentID": "STU000046",
+    "Timestamp": "2026-02-19T21:37:44Z",
+    "Action": "login",
+    "Duration": 5301
+  },
+  {
+    "StudentID": "STU000140",
+    "Timestamp": "2026-02-20T22:18:43Z",
+    "Action": "login",
+    "Duration": 6544
+  },
+  {
+    "StudentID": "STU000185",
+    "Timestamp": "2026-01-18T18:31:32Z",
+    "Action": "login",
+    "Duration": 5165
+  },
+  {
+    "StudentID": "STU000038",
+    "Timestamp": "2025-12-31T21:46:58Z",
+    "Action": "login",
+    "Duration": 2607
+  },
+  {
+    "StudentID": "STU000109",
+    "Timestamp": "2025-12-30T18:36:43Z",
+    "Action": "login",
+    "Duration": 5758
+  },
+  {
+    "StudentID": "STU000081",
+    "Timestamp": "2026-02-15T16:24:18Z",
+    "Action": "login",
+    "Duration": 6455
+  },
+  {
+    "StudentID": "STU000068",
+    "Timestamp": "2026-02-21T19:45:38Z",
+    "Action": "login",
+    "Duration": 4142
+  },
+  {
+    "StudentID": "STU000023",
+    "Timestamp": "2026-02-14T05:41:10Z",
+    "Action": "login",
+    "Duration": 1465
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2026-01-20T09:48:40Z",
+    "Action": "login",
+    "Duration": 2092
+  },
+  {
+    "StudentID": "STU000041",
+    "Timestamp": "2026-02-12T21:47:43Z",
+    "Action": "login",
+    "Duration": 5717
+  },
+  {
+    "StudentID": "STU000169",
+    "Timestamp": "2026-02-22T12:30:55Z",
+    "Action": "login",
+    "Duration": 6504
+  },
+  {
+    "StudentID": "STU000117",
+    "Timestamp": "2026-01-01T14:28:25Z",
+    "Action": "login",
+    "Duration": 2647
+  },
+  {
+    "StudentID": "STU000106",
+    "Timestamp": "2026-02-09T23:49:48Z",
+    "Action": "login",
+    "Duration": 3045
+  },
+  {
+    "StudentID": "STU000179",
+    "Timestamp": "2026-01-16T16:07:27Z",
+    "Action": "login",
+    "Duration": 5825
+  },
+  {
+    "StudentID": "STU000011",
+    "Timestamp": "2026-01-08T03:14:12Z",
+    "Action": "login",
+    "Duration": -4011
+  },
+  {
+    "StudentID": "STU000194",
+    "Timestamp": "2026-02-22T23:50:57Z",
+    "Action": "login",
+    "Duration": 1162
+  },
+  {
+    "StudentID": "STU000038",
+    "Timestamp": "2026-02-08T20:58:31Z",
+    "Action": "login",
+    "Duration": 4333
+  },
+  {
+    "StudentID": "STU000191",
+    "Timestamp": "2025-12-30T11:23:54Z",
+    "Action": "login",
+    "Duration": 87
+  },
+  {
+    "StudentID": "STU000062",
+    "Timestamp": "2026-02-04T11:02:12Z",
+    "Action": "login",
+    "Duration": 4365
+  },
+  {
+    "StudentID": "STU000037",
+    "Timestamp": "2026-01-04T13:02:16Z",
+    "Action": "login",
+    "Duration": 3278
+  },
+  {
+    "StudentID": "STU000143",
+    "Timestamp": "2026-01-24T14:33:00Z",
+    "Action": "login",
+    "Duration": 3925
+  },
+  {
+    "StudentID": "STU000109",
+    "Timestamp": "2026-01-03T02:13:50Z",
+    "Action": "login",
+    "Duration": 340
+  },
+  {
+    "StudentID": "STU000175",
+    "Timestamp": "2026-02-24T03:07:16Z",
+    "Action": "login",
+    "Duration": 1943
+  },
+  {
+    "StudentID": "STU000076",
+    "Timestamp": "2026-01-20T06:01:19Z",
+    "Action": "login",
+    "Duration": 1033
+  },
+  {
+    "StudentID": "STU000142",
+    "Timestamp": "2026-01-19T03:09:46Z",
+    "Action": "login",
+    "Duration": 3487
+  },
+  {
+    "StudentID": "STU000119",
+    "Timestamp": "2026-01-04T00:26:09Z",
+    "Action": "login",
+    "Duration": 1921
+  },
+  {
+    "StudentID": "STU000094",
+    "Timestamp": "2026-01-25T15:33:36Z",
+    "Action": "login",
+    "Duration": 2821
+  },
+  {
+    "StudentID": "STU000157",
+    "Timestamp": "2026-01-16T20:44:07Z",
+    "Action": "login",
+    "Duration": 385
+  },
+  {
+    "StudentID": "STU000042",
+    "Timestamp": "2026-02-03T19:10:40Z",
+    "Action": "login",
+    "Duration": 4854
+  },
+  {
+    "StudentID": "STU000167",
+    "Timestamp": "2026-01-01T08:21:37Z",
+    "Action": "login",
+    "Duration": 6101
+  },
+  {
+    "StudentID": "STU000088",
+    "Timestamp": "2026-02-19T18:08:55Z",
+    "Action": "login",
+    "Duration": 5750
+  },
+  {
+    "StudentID": "STU000152",
+    "Timestamp": "2026-01-12T21:05:37Z",
+    "Action": "login",
+    "Duration": 3849
+  },
+  {
+    "StudentID": "STU000101",
+    "Timestamp": "2026-01-16T09:04:29Z",
+    "Action": "login",
+    "Duration": 3182
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2025-12-31T10:45:46Z",
+    "Action": "login",
+    "Duration": 1824
+  },
+  {
+    "StudentID": "STU000108",
+    "Timestamp": "2026-01-29T09:31:52Z",
+    "Action": "login",
+    "Duration": 2079
+  },
+  {
+    "StudentID": "STU000048",
+    "Timestamp": "2026-02-18T00:32:50Z",
+    "Action": "login",
+    "Duration": 6647
+  },
+  {
+    "StudentID": "STU000042",
+    "Timestamp": "2026-02-11T06:55:19Z",
+    "Action": "login",
+    "Duration": 1728
+  },
+  {
+    "StudentID": "STU000103",
+    "Timestamp": "2026-01-16T11:42:57Z",
+    "Action": "login",
+    "Duration": 4925
+  },
+  {
+    "StudentID": "STU000120",
+    "Timestamp": "2026-01-25T14:57:17Z",
+    "Action": "login",
+    "Duration": 3931
+  },
+  {
+    "StudentID": "STU000115",
+    "Timestamp": "2026-02-12T06:17:12Z",
+    "Action": "login",
+    "Duration": 5193
+  },
+  {
+    "StudentID": "STU000174",
+    "Timestamp": "2026-01-13T07:09:37Z",
+    "Action": "login",
+    "Duration": 7127
+  },
+  {
+    "StudentID": "STU000125",
+    "Timestamp": "2026-01-15T12:43:01Z",
+    "Action": "login",
+    "Duration": 4486
+  },
+  {
+    "StudentID": "STU000099",
+    "Timestamp": "2026-02-05T08:45:30Z",
+    "Action": "login",
+    "Duration": 656
+  },
+  {
+    "StudentID": "STU000013",
+    "Timestamp": "2026-01-22T12:16:58Z",
+    "Action": "login",
+    "Duration": 3032
+  },
+  {
+    "StudentID": "STU000071",
+    "Timestamp": "2025-12-28T11:15:47Z",
+    "Action": "login",
+    "Duration": 4310
+  },
+  {
+    "StudentID": "STU000047",
+    "Timestamp": "2026-01-21T03:17:26Z",
+    "Action": "login",
+    "Duration": 4255
+  },
+  {
+    "StudentID": "STU000101",
+    "Timestamp": "2026-02-19T18:04:40Z",
+    "Action": "login",
+    "Duration": 5380
+  },
+  {
+    "StudentID": "STU000184",
+    "Timestamp": "2026-01-16T18:54:26Z",
+    "Action": "login",
+    "Duration": 2260
+  },
+  {
+    "StudentID": "STU000027",
+    "Timestamp": "2026-01-30T17:25:15Z",
+    "Action": "login",
+    "Duration": 528
+  },
+  {
+    "StudentID": "STU000040",
+    "Timestamp": "2026-01-30T14:15:08Z",
+    "Action": "login",
+    "Duration": 1183
+  },
+  {
+    "StudentID": "STU000197",
+    "Timestamp": "2026-01-19T01:17:16Z",
+    "Action": "login",
+    "Duration": 5986
+  },
+  {
+    "StudentID": "STU000031",
+    "Timestamp": "2025-12-28T15:31:54Z",
+    "Action": "login",
+    "Duration": 2698
+  },
+  {
+    "StudentID": "STU000099",
+    "Timestamp": "2026-02-08T08:25:35Z",
+    "Action": "login",
+    "Duration": 741
+  },
+  {
+    "StudentID": "STU000098",
+    "Timestamp": "2026-01-27T05:53:21Z",
+    "Action": "login",
+    "Duration": 2159
+  },
+  {
+    "StudentID": "STU000198",
+    "Timestamp": "2026-02-15T02:03:36Z",
+    "Action": "login",
+    "Duration": 5542
+  },
+  {
+    "StudentID": "STU000015",
+    "Timestamp": "2026-01-25T00:16:05Z",
+    "Action": "login"
+  },
+  {
+    "StudentID": "STU000101",
+    "Timestamp": "2026-02-23T16:33:05Z",
+    "Action": "login",
+    "Duration": 2012
+  },
+  {
+    "StudentID": "STU000126",
+    "Timestamp": "2025-12-30T15:07:41Z",
+    "Action": "login",
+    "Duration": 1597
+  },
+  {
+    "StudentID": "STU000039",
+    "Timestamp": "2026-02-14T13:28:19Z",
+    "Action": "login",
+    "Duration": 4937
+  },
+  {
+    "StudentID": "STU000033",
+    "Timestamp": "2025-12-29T18:02:31Z",
+    "Action": "login",
+    "Duration": 1768
+  },
+  {
+    "StudentID": "STU000080",
+    "Timestamp": "2026-02-04T12:57:51Z",
+    "Action": "login",
+    "Duration": 3533
+  },
+  {
+    "StudentID": "STU000123",
+    "Timestamp": "2026-02-17T11:35:02Z",
+    "Action": "login",
+    "Duration": 5745
+  },
+  {
+    "StudentID": "STU000035",
+    "Timestamp": "2026-02-14T20:36:29Z",
+    "Action": "login",
+    "Duration": 5848
+  },
+  {
+    "StudentID": "STU000141",
+    "Timestamp": "2026-01-20T22:45:29Z",
+    "Action": "login",
+    "Duration": 2631
+  },
+  {
+    "StudentID": "STU000186",
+    "Timestamp": "2026-02-08T12:31:21Z",
+    "Action": "login",
+    "Duration": 5517
+  },
+  {
+    "StudentID": "STU000097",
+    "Timestamp": "2026-01-09T22:58:58Z",
+    "Action": "login",
+    "Duration": 1737
+  },
+  {
+    "StudentID": "STU000072",
+    "Timestamp": "2026-02-16T14:34:51Z",
+    "Action": "login",
+    "Duration": 5898
+  },
+  {
+    "StudentID": "STU000116",
+    "Timestamp": "2026-02-04T00:26:33Z",
+    "Action": "login",
+    "Duration": 1179
+  },
+  {
+    "StudentID": "STU000099",
+    "Timestamp": "2026-02-14T20:18:00Z",
+    "Action": "login",
+    "Duration": 7154
+  },
+  {
+    "StudentID": "STU000092",
+    "Timestamp": "2026-01-17T14:43:24Z",
+    "Action": "login",
+    "Duration": 900
+  },
+  {
+    "StudentID": "STU000075",
+    "Timestamp": "2026-01-31T15:14:41Z",
+    "Action": "login",
+    "Duration": 2885
+  },
+  {
+    "StudentID": "STU000157",
+    "Timestamp": "2026-01-16T14:44:55Z",
+    "Action": "login",
+    "Duration": 1209
+  },
+  {
+    "StudentID": "STU000011",
+    "Timestamp": "2025-12-29T01:09:04Z",
+    "Action": "login",
+    "Duration": 6180
+  },
+  {
+    "StudentID": "STU000162",
+    "Timestamp": "2026-02-11T13:03:28Z",
+    "Action": "login",
+    "Duration": 4696
+  },
+  {
+    "StudentID": "STU000003",
+    "Timestamp": "2026-01-24T14:36:37Z",
+    "Action": "login",
+    "Duration": 5470
+  },
+  {
+    "StudentID": "STU000172",
+    "Timestamp": "2026-01-02T03:54:19Z",
+    "Action": "login",
+    "Duration": 7047
+  },
+  {
+    "StudentID": "STU000056",
+    "Timestamp": "2026-02-18T20:31:03Z",
+    "Action": "login",
+    "Duration": 5706
+  },
+  {
+    "StudentID": "STU000091",
+    "Timestamp": "2026-01-07T12:31:16Z",
+    "Action": "login",
+    "Duration": 6406
+  },
+  {
+    "StudentID": "STU000096",
+    "Timestamp": "2026-01-18T10:39:39Z",
+    "Action": "login",
+    "Duration": 6476
+  },
+  {
+    "StudentID": "STU000162",
+    "Timestamp": "2026-01-20T20:52:29Z",
+    "Action": "login",
+    "Duration": 796
+  },
+  {
+    "StudentID": "STU000110",
+    "Timestamp": "2026-01-07T07:10:47Z",
+    "Action": "login",
+    "Duration": 3274
+  },
+  {
+    "StudentID": "STU000127",
+    "Timestamp": "2026-01-01T12:03:37Z",
+    "Action": "login",
+    "Duration": 4073
+  },
+  {
+    "StudentID": "STU000099",
+    "Timestamp": "2026-01-27T12:43:31Z",
+    "Action": "login",
+    "Duration": 2391
+  },
+  {
+    "StudentID": "STU000128",
+    "Timestamp": "2026-01-22T20:00:55Z",
+    "Action": "login",
+    "Duration": 1875
+  }
+]
